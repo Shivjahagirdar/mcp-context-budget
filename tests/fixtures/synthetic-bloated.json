@@ -1,0 +1,2725 @@
+{
+ "tools": [
+  {
+   "name": "crm_0_records",
+   "description": "Search CRM records of kind 0 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_1_records",
+   "description": "Search CRM records of kind 1 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_2_records",
+   "description": "Search CRM records of kind 2 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_3_records",
+   "description": "Search CRM records of kind 3 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_4_records",
+   "description": "Search CRM records of kind 4 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_5_records",
+   "description": "Search CRM records of kind 5 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_6_records",
+   "description": "Search CRM records of kind 6 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_7_records",
+   "description": "Search CRM records of kind 7 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_8_records",
+   "description": "Search CRM records of kind 8 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_9_records",
+   "description": "Search CRM records of kind 9 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_10_records",
+   "description": "Search CRM records of kind 10 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_11_records",
+   "description": "Search CRM records of kind 11 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_12_records",
+   "description": "Search CRM records of kind 12 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_13_records",
+   "description": "Search CRM records of kind 13 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_14_records",
+   "description": "Search CRM records of kind 14 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_15_records",
+   "description": "Search CRM records of kind 15 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_16_records",
+   "description": "Search CRM records of kind 16 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_17_records",
+   "description": "Search CRM records of kind 17 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_18_records",
+   "description": "Search CRM records of kind 18 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_19_records",
+   "description": "Search CRM records of kind 19 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_20_records",
+   "description": "Search CRM records of kind 20 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_21_records",
+   "description": "Search CRM records of kind 21 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_22_records",
+   "description": "Search CRM records of kind 22 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_23_records",
+   "description": "Search CRM records of kind 23 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_24_records",
+   "description": "Search CRM records of kind 24 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_25_records",
+   "description": "Search CRM records of kind 25 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_26_records",
+   "description": "Search CRM records of kind 26 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_27_records",
+   "description": "Search CRM records of kind 27 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_28_records",
+   "description": "Search CRM records of kind 28 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_29_records",
+   "description": "Search CRM records of kind 29 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_30_records",
+   "description": "Search CRM records of kind 30 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_31_records",
+   "description": "Search CRM records of kind 31 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_32_records",
+   "description": "Search CRM records of kind 32 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_33_records",
+   "description": "Search CRM records of kind 33 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_34_records",
+   "description": "Search CRM records of kind 34 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "crm_35_records",
+   "description": "Search CRM records of kind 35 by keyword and return matching rows with all fields for review.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "keyword": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "k0",
+       "k1",
+       "k2",
+       "k3",
+       "k4",
+       "k5",
+       "k6",
+       "k7",
+       "k8",
+       "k9",
+       "k10",
+       "k11",
+       "k12",
+       "k13",
+       "k14",
+       "k15",
+       "k16",
+       "k17",
+       "k18",
+       "k19",
+       "k20",
+       "k21",
+       "k22",
+       "k23",
+       "k24",
+       "k25",
+       "k26",
+       "k27",
+       "k28",
+       "k29"
+      ]
+     },
+     "filter": {
+      "type": "object",
+      "properties": {
+       "a": {
+        "type": "object",
+        "properties": {
+         "b": {
+          "type": "object",
+          "properties": {
+           "c": {
+            "type": "object",
+            "properties": {
+             "d": {
+              "type": "object",
+              "properties": {
+               "e": {
+                "type": "string"
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "name": "query",
+   "description": "This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. This tool searches across every record in the workspace. ```json\n{\"q\":\"x\"}\n```\n```json\n{\"q\":\"y\"}\n```",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "q": {
+      "type": "string",
+      "description": "text"
+     }
+    }
+   }
+  },
+  {
+   "name": "helper",
+   "description": "",
+   "inputSchema": {
+    "type": "object",
+    "properties": {}
+   }
+  }
+ ]
+}

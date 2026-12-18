@@ -1,0 +1,56 @@
+[
+ {
+  "gate": "secret_scan",
+  "passed": true,
+  "detail": "no secrets found",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "license",
+  "passed": true,
+  "detail": "MIT",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "tests",
+  "passed": true,
+  "detail": "15 passed in 0.91s",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "skill_structure",
+  "passed": true,
+  "detail": "valid",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "claims",
+  "passed": true,
+  "detail": "no unsupported claims",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "clean_skill_install",
+  "passed": true,
+  "detail": "Skill folder alone, fresh venv, env -i, python -I: exit 0, report produced",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "clean_package_install",
+  "passed": true,
+  "detail": "pip install . into fresh venv; mcp-budget CLI ran",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "demo_parity",
+  "passed": true,
+  "detail": "JS demo analyzer equals Python on both fixtures (tests/test_demo_parity.py)",
+  "ran_at": "2026-11-25T00:52:31Z"
+ },
+ {
+  "gate": "real_server_benchmark",
+  "passed": false,
+  "detail": "Not run: executing downloaded third-party servers was blocked in this environment; claims limited to synthetic fixtures",
+  "ran_at": "2026-11-25T00:52:31Z"
+ }
+]

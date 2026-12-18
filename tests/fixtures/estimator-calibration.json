@@ -1,0 +1,11 @@
+{
+ "kw": 10.0,
+ "kn": 3,
+ "kp": 4,
+ "test_aggregate_error": 0.0067,
+ "test_median_abs_error": 0.0153,
+ "test_p90_abs_error": 0.0824,
+ "n_train": 43,
+ "n_test": 42,
+ "reference": "BPE tokenizer.json bundled in anthropic==0.34.2 (legacy Claude tokenizer)"
+}
