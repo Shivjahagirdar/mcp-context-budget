@@ -21,7 +21,8 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}.bar{height:6px;backgrou
 .sm{font-size:13px;margin:4px 0}.tag{display:inline-block;font:600 11px ui-monospace,monospace;padding:1px 6px;border-radius:4px;margin-right:6px;border:1px solid currentColor}
 .error{color:var(--err)}.warn{color:var(--warn)}.info{color:var(--mute)}.ok{color:var(--accent)}
 .status{font-weight:600}.note{font-size:12px;color:var(--mute);margin-top:12px}#err{color:var(--err);font-size:13px;margin-top:8px}
-</style></head><body><main>
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2f5d50"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes">
+</head><body><main>
 <h1>MCP context budget</h1>
 <p class="lede">Paste an MCP <code>tools/list</code> result. You get the estimated tokens each tool adds to every request, and the description problems that make agents pick the wrong tool. Everything runs in your browser. Nothing is uploaded.</p>
 <div class="grid">
@@ -68,4 +69,5 @@ function render(){ $("err").textContent="";let tools;try{tools=normalize(JSON.pa
  h+=`</tbody></table>`;const sm=r.tools.filter(t=>t.smells.length);if(sm.length){h+=`<h3 style="font-size:14px;margin:14px 0 4px">Smells</h3>`;sm.forEach(t=>t.smells.forEach(s=>h+=`<p class="sm ${s.severity}"><span class="tag">${s.code}</span><code>${esc(t.name)}</code> ${esc(s.message)}</p>`))}else{h+=`<p class="sm ok">No smells found.</p>`}
  $("out").innerHTML=`<h2 style="font-size:15px;margin:0 0 8px">Report</h2>`+h;}
 $("go").onclick=render;$("s1").onclick=()=>{$("src").value=SAMPLE_BLOATED;render()};$("s2").onclick=()=>{$("src").value=SAMPLE_LEAN;render()};
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body></html>
